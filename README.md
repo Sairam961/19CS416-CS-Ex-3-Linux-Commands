@@ -117,5 +117,10 @@ After completing this experiment, students will be able to:
 
 ---
 
+### Output
+
+<img width="1866" height="1270" alt="image" src="https://github.com/user-attachments/assets/04d3562b-2140-4dff-8b6c-49c61bda8ac7" />
+
+
 ### Result
 Oracle VirtualBox was installed successfully, Kali Linux was configured successfully, and basic Linux commands were executed successfully.
